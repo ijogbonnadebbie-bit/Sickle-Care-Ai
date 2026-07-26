@@ -1,0 +1,6 @@
+{
+  "name": "SickleCare AI",
+  "description": "Digital healthcare platform specifically designed for Nigerians living with Sickle Cell Disease (SCD), caregivers, and healthcare professionals.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
